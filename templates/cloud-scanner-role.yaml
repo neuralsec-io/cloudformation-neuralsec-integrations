@@ -30,7 +30,7 @@ Resources:
       MaxSessionDuration: 3600
       Tags:
         - Key: neuralsec:integration-version
-          Value: "0.3.25" # cfngen:integration-version
+          Value: "0.3.26" # cfngen:integration-version
       AssumeRolePolicyDocument:
         Version: "2012-10-17"
         Statement:
@@ -524,6 +524,7 @@ Resources:
               - datasync:DescribeTask
               - datasync:ListTagsForResource
               - datasync:ListTasks
+              - ecr:DescribeImages
               - ecr:DescribeRepositories
               - ecr:GetLifecyclePolicy
               - ecr:GetRegistryScanningConfiguration
